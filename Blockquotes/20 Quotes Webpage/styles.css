@@ -1,0 +1,18 @@
+body{
+    background-color: white;
+    padding: 20px;
+}
+
+blockquote, p{
+    color: black
+}
+
+blockquote{
+    background-color: lightpink;
+    padding: 20px;
+}
+
+a{
+    color: hotpink;
+    font-weight: bold;
+}
